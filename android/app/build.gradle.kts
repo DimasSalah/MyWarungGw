@@ -19,6 +19,7 @@ android {
         applicationId = "com.example.my_warung"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
+        // Flutter's default API level 24 satisfies mobile_scanner's API 23 minimum.
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
